@@ -53,7 +53,7 @@ Discover what each division is good (and bad) at! Positive traits are listed in 
 - Few defenses
 ```
 ## Airforce
-- Provide Intelligence
+- Provide intelligence
 - Destroy key structures and units
 - Infiltrate enemies
 ```diff
@@ -63,9 +63,9 @@ Discover what each division is good (and bad) at! Positive traits are listed in 
 + Versatile
 # Planes
 # Espionage
-- Very vulnerable to Anti-Air
+- Very vulnerable to anti-air
 - Expensive
-- Units reload
+- Units must reload
 ```
 ## Navy
 - Controls seas
