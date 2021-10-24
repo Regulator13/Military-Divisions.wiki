@@ -4,4 +4,6 @@ Military-Divisions is an OpenRA mod that introduces 6 new factions. Each faction
 
 The normal factions are still present so the AI can still play effectively. Choose a division, find some friends, and get playing!
 
-[Divisions Descriptions](https://github.com/Regulator13/Military-Divisions/wiki/Divisions)
+[Divisions' Descriptions](https://github.com/Regulator13/Military-Divisions/wiki/Divisions)
+
+[Picture Of All Divisions' Units](https://github.com/Regulator13/Military-Divisions/wiki/Divisions'-Units-Summary)
