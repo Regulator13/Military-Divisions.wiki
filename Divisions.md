@@ -8,6 +8,7 @@ Discover what each division is good (and bad) at! Positive traits are listed in 
 ```diff
 + Cheap bases and refineries
 + Strong passive defenses
++ Veterancy
 # Loner units
 # Buildings > units
 - Small attack force
