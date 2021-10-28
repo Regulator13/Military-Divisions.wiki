@@ -1,0 +1,1 @@
+![Primary = Main Division, Secondary = Backup, Tertiary = Has some overlapping units](https://github.com/Regulator13/Military-Divisions/blob/master/Divisions-Traits-Image.png)
