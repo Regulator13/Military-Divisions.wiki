@@ -7,3 +7,5 @@ The normal factions are still present so the AI can still play effectively. Choo
 [Divisions' Descriptions](https://github.com/Regulator13/Military-Divisions/wiki/Divisions)
 
 [Picture Of All Divisions' Units](https://github.com/Regulator13/Military-Divisions/wiki/Divisions'-Units-Summary)
+
+[Divisions' Strengths](https://github.com/Regulator13/Military-Divisions/wiki/Divisions'-Strengths-Summary)
